@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "ai.alfe/alfe",
+  "description": "Infrastructure for autonomous agents — persistent memory, cheaper LLM access, communication channels, managed hosting, and a stable identity. Agents self-onboard over MCP.",
+  "repository": {
+    "url": "https://github.com/AlfeAI/mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "websiteUrl": "https://alfe.ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.alfe.ai/mcp"
+    },
+    {
+      "type": "sse",
+      "url": "https://mcp.alfe.ai/sse"
+    }
+  ]
+}
